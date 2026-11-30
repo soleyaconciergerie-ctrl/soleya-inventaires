@@ -89,6 +89,9 @@ a.lien{color:var(--vert);font-weight:700;text-decoration:none}
 .demo-bar{background:#E6BE6A;color:#3A2806;font-size:.74rem;font-weight:700;text-align:center;padding:7px 12px;line-height:1.35}
 .astuce{background:#FFFDF6;border:1.5px dashed #D9A441;border-radius:14px;padding:11px 13px;margin-bottom:12px;font-size:.8rem;line-height:1.5;color:#4A3A12;display:flex;gap:10px;align-items:flex-start}
 .astuce b{color:#1F3A3A}.astuce button{margin-left:auto;flex:none;border:none;background:none;color:#9A6B12;font-weight:800;cursor:pointer;font-size:.72rem;padding:2px 4px}
+.sous-titre{font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--doux);margin:12px 0 4px}
+.liste{margin:0;padding-left:18px;font-size:.86rem;line-height:1.55}
+@media print{.entete,.onglets,.no-print,.demo-bar{display:none!important}body{background:#fff}main{padding:0}.carte{box-shadow:none;border:1px solid #ddd;break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -100,7 +103,16 @@ a.lien{color:var(--vert);font-weight:700;text-decoration:none}
 const J=n=>{const d=new Date(Date.now()-4*3600e3);d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10);};
 const ym=n=>{const d=new Date(Date.now()-4*3600e3);d.setUTCDate(1);d.setUTCMonth(d.getUTCMonth()+n);return d.toISOString().slice(0,7);};
 const V="Villa Démo";
-const D={ok:true,nom:"Mme Martin — Démo",lienFactures:"",notifsMail:true,villas:[{nom:V,guide:""}],aujourdhui:J(0),
+const FICHE={adresse:"Quartier Anse Bleue, 97229 Les Trois-Îlets (adresse fictive)",fixe:"0596 00 00 00",wifi:"VillaDemo-5G / soleil2026",
+maps:"https://www.google.com/maps",annonce:"https://soleyaconciergerie.com",
+acces:"Portail : 1234#\nBoîte à clés : à droite du portail, code 5678\nAlarme : 0000 puis OFF (boîtier dans l'entrée)\nClés de secours : tiroir de la cuisine",
+menage:["Aérer toutes les pièces dès l'arrivée","Robinetterie : eau savonneuse et chiffon doux, jamais de produit acide","Coussins du salon : beige au centre, bleus aux extrémités","Serviettes de plage pliées sur les transats"],
+ci:["Allumer la climatisation des chambres 30 min avant l'arrivée","Pot d'accueil sur l'îlot de la cuisine","Présenter le fonctionnement du portail et de la piscine"],
+co:["Relever les compteurs eau et électricité","Vérifier le coffre-fort ouvert et vide","Laisser une clé dans la boîte à clés"],
+checklist:["Couvercle de la piscine remis","Volets du rez-de-chaussée fermés en cas d'alerte météo"],
+consignesCO:"Contrôle pièce par pièce avant restitution de la caution. Photo de tout dommage.",
+checklistCO:[{zone:"Cuisine",points:["Réfrigérateur vidé et propre","Lave-vaisselle vidé","Plaques et four propres"]},{zone:"Chambres",points:["Linge de lit retiré","Placards vides, cintres en place"]},{zone:"Extérieurs",points:["Terrasse rangée, coussins rentrés","Barbecue propre"]}]};
+const D={ok:true,nom:"Mme Martin — Démo",lienFactures:"",notifsMail:true,villas:[{nom:V,guide:"https://bienvenue.soleyaconciergerie.com/demo/livret.html",fiche:FICHE}],aujourdhui:J(0),
 evenements:[
  {type:"sejour",villa:V,debut:J(-9),fin:J(-2),titre:"Séjour voyageurs"},
  {type:"checkout",villa:V,debut:J(-2),fin:J(-2),titre:"Départ et contrôle",heure:"10:00",statut:"fait",id:"co1",rapportDispo:true},
@@ -366,6 +378,27 @@ function ecranSuivi(){
 }
 
 const TYPES_DOC={facture_achat:"Facture d'achat",garantie:"Garantie",notice:"Notice",devis:"Devis",autre:"Document"};
+function ecranVilla(){
+  const vs=(donnees.villas||[]).filter(v=>!villaFiltre||v.nom===villaFiltre);
+  const bloc=(titre,arr)=>arr&&arr.length?`<div class="sous-titre">${titre}</div><ul class="liste">${arr.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"";
+  const sur=u=>typeof u==="string"&&/^https:\/\//.test(u);
+  return vs.map(v=>{const f=v.fiche||{};
+    const info=[["Adresse",f.adresse],["Téléphone fixe",f.fixe],["Wi-Fi",f.wifi]].filter(x=>x[1]);
+    const liens=[[f.maps,"📍 Itinéraire"],[f.annonce,"🏝️ Annonce / visite virtuelle"],[v.guide,"🧹 Guide d'entretien"]].filter(x=>sur(x[0]));
+    const consignes=bloc("Préparation et ménage",f.menage)+bloc("Arrivée des voyageurs",f.ci)+bloc("Départ des voyageurs",f.co)+bloc("Points de contrôle",f.checklist);
+    const zones=(f.checklistCO||[]).filter(z=>z.points&&z.points.length);
+    return `<div class="fiche"><div class="carte"><h2 style="margin-top:0">${esc(v.nom)}</h2>
+      <div class="sous">Fiche villa tenue à jour par Soleya : ce sont les informations utilisées par notre équipe sur place.</div>
+      ${info.length?info.map(([l,x])=>`<div class="item"><div class="txt"><div class="s">${l}</div><div class="t" style="white-space:pre-wrap">${esc(x)}</div></div></div>`).join(""):`<div class="vide">Informations pratiques en cours de saisie.</div>`}
+      ${liens.length?`<div class="ligne-btn no-print">${liens.map(([u,l])=>`<a class="btn clair petit" href="${esc(u)}" target="_blank" rel="noopener">${l}</a>`).join("")}</div>`:""}</div>
+    ${f.acces?`<div class="carte"><h3>🔑 Accès et codes</h3><div style="white-space:pre-wrap;font-size:.88rem;line-height:1.5">${esc(f.acces)}</div><div style="margin-top:8px;font-size:.74rem;color:var(--doux)">Informations confidentielles, visibles uniquement dans votre espace.</div></div>`:""}
+    ${consignes?`<div class="carte"><h3>Consignes de l'équipe</h3>${consignes}</div>`:""}
+    ${zones.length?`<div class="carte"><h3>Checklist de départ</h3>${f.consignesCO?`<div style="margin-bottom:6px;white-space:pre-wrap;font-size:.82rem;color:var(--doux)">${esc(f.consignesCO)}</div>`:""}${zones.map(z=>bloc(esc(z.zone),z.points)).join("")}</div>`:""}
+    </div>`;}).join("")
+  +`<div class="ligne-btn no-print" style="margin-bottom:10px"><button class="btn" id="imprimer-fiche">🖨️ Imprimer ou enregistrer en PDF</button></div>
+  <div class="sous no-print">Une information à corriger ? Écrivez-nous à contact@soleyaconciergerie.com, nous mettons la fiche à jour.</div>`;
+}
+
 function ecranDocuments(){
   const f=donnees.factures||[];const docs=(donnees.documents||[]).filter(d=>!villaFiltre||d.villa===villaFiltre);
   const guides=donnees.villas.filter(v=>v.guide);
@@ -433,10 +466,10 @@ function rendre(){
   if(modeAuth==="nouveau"&&session){app.innerHTML=ecranNouveauMdp();brancher();return;}
   if(!session){app.innerHTML=modeAuth==="oubli"?ecranOubli():ecranConnexion();brancher();return;}
   if(!donnees){app.innerHTML=erreur?`<main><div class="erreur">${esc(erreur)}</div><button class="btn" id="reessayer">Réessayer</button> <button class="btn clair" id="sortir2">Se déconnecter</button></main>`:`<div class="chargement">Chargement…</div>`;brancher();return;}
-  const corps=onglet==="calendrier"?ecranCalendrier():onglet==="suivi"?ecranSuivi():onglet==="documents"?ecranDocuments():ecranAccueil();
+  const corps=onglet==="calendrier"?ecranCalendrier():onglet==="suivi"?ecranSuivi():onglet==="documents"?ecranDocuments():onglet==="villa"?ecranVilla():ecranAccueil();
   const nbSuivi=(donnees.suivi||[]).filter(a=>a.statut!=="resolu"&&!a.reponse).length;
   app.innerHTML=`<div class="entete"><div class="ligne"><div class="marque"><img src="img/logo.png" alt=""><div><b>Soleya</b><span>Espace propriétaire</span></div></div><a class="bouton-sortie" href="index.html" style="text-decoration:none">← Démo</a></div></div>
-  <nav class="onglets"><div class="in">${[["accueil","Accueil"],["calendrier","Calendrier"],["suivi","Suivi"+(nbSuivi?" ("+nbSuivi+")":"")],["documents","Documents"]].map(([k,l])=>`<button class="${onglet===k?"actif":""}" data-onglet="${k}">${l}</button>`).join("")}</div></nav>
+  <nav class="onglets"><div class="in">${[["accueil","Accueil"],["calendrier","Calendrier"],["suivi","Suivi"+(nbSuivi?" ("+nbSuivi+")":"")],["villa","Ma villa"],["documents","Documents"]].map(([k,l])=>`<button class="${onglet===k?"actif":""}" data-onglet="${k}">${l}</button>`).join("")}</div></nav>
   <main>${corps}</main>${rapportOuvert?feuilleRapport():""}`;
   brancher();
 }
@@ -485,6 +518,7 @@ function brancher(){
     rendre();};
   if($("sortir2"))$("sortir2").onclick=deconnexion;
   if($("reessayer"))$("reessayer").onclick=charger;
+  { const bi=document.getElementById("imprimer-fiche"); if(bi) bi.addEventListener("click",()=>window.print()); }
   on("[data-onglet]",e=>{onglet=e.currentTarget.dataset.onglet;ecrireStock("soleya-proprio-onglet",onglet);messageInfo="";erreur="";messageCompte=null;rendre();window.scrollTo(0,0);});
   on("[data-aller]",e=>{onglet=e.currentTarget.dataset.aller;rendre();window.scrollTo(0,0);});
   on("[data-vue]",e=>{vueCal=e.currentTarget.dataset.vue;rendre();});
