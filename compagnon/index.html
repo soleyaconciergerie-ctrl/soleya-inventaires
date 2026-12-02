@@ -730,7 +730,8 @@ const T={
  ontherock:{S1:20,S2:10,S3:25,S4:40,S5:40,S6:35,S7:65,S8:60,S9:60,S10:100},
  blackstone:{S1:20,S2:10,S3:25,S4:40,S5:40,S6:35,S7:65,S8:60,S9:60,S10:100},
  natureparadise:{S1:35,S2:20,S3:10,S4:25,S5:45,S6:35,S7:75,S8:70,S9:55,S10:105},
- happybay:{S1:65,S2:70,S3:80,S4:90,S5:40,S6:50,S7:10,S8:25,S9:60,S10:85}
+ happybay:{S1:65,S2:70,S3:80,S4:90,S5:40,S6:50,S7:10,S8:25,S9:60,S10:85},
+ perla:{S1:65,S2:70,S3:60,S4:75,S5:40,S6:25,S7:60,S8:40,S9:10,S10:50}
 };
 const V=[
  {id:"mae",n:"Villa Maé",c:"Les Trois-Îlets",lat:14.5559,lon:-61.0502},
@@ -738,7 +739,8 @@ const V=[
  {id:"ontherock",n:"On The Rock",c:"Le Diamant",lat:14.4723,lon:-61.0436},
  {id:"blackstone",n:"Black Stone",c:"Le Diamant",lat:14.4821,lon:-61.0201},
  {id:"natureparadise",n:"Nature Paradise",c:"Rivière-Pilote",lat:14.5259,lon:-60.8754},
- {id:"happybay",n:"Happy Bay",c:"Le Prêcheur",lat:14.7814,lon:-61.2083}
+ {id:"happybay",n:"Happy Bay",c:"Le Prêcheur",lat:14.7814,lon:-61.2083},
+ {id:"perla",n:"Villa Perla",c:"La Trinité",lat:14.7545,lon:-60.9708}
 ];
 const REPERES=[["Grand'Rivière",14.874,-61.181,"s"],["Saint-Pierre",14.742,-61.176,"o"],["Le Carbet",14.709,-61.183,"o"],["Fort-de-France",14.602,-61.067,"o"],["La Trinité",14.735,-60.966,"e"],["Le François",14.613,-60.902,"e"],["Les Trois-Îlets",14.538,-61.037,"o"],["Le Diamant",14.480,-61.030,"s"],["Sainte-Anne",14.436,-60.880,"e"]];
 const LO0=-61.229,LA1=14.8788,KX=107.74,KY=110.6,SC=1.5911;
@@ -1588,6 +1590,13 @@ const PRAT={
     ["🛒","Super U Saint-Pierre","","Super U Saint-Pierre Martinique"],
     ["🧺","Marché de Saint-Pierre","Tous les jours 6h-14h — fruits, légumes, poissons","Marché Saint-Pierre Martinique"],
     ["💊","Pharmacie du bourg","Bourg de Saint-Pierre","Pharmacie Saint-Pierre Martinique"]
+  ],
+  perla:[
+    ["🏖️","Plage de Cosmy","À 750 m — 3 min en voiture","Plage de Cosmy La Trinité Martinique"],
+    ["💊","Pharmacies du bourg","Rue Joseph Lagrosillière — 5 min en voiture","Pharmacie La Trinité Martinique"],
+    ["🛒","Carrefour Market","Zone du Bac, La Trinité — 5 min en voiture","Carrefour Market La Trinité Martinique"],
+    ["⛽","Station Total","ZAC du Bac, route de Tartane — 5 min","Station Total La Trinité Martinique"],
+    ["🛒","Euromarché","Centre commercial Océanis, Le Robert — 15 min","Euromarché Océanis Le Robert Martinique"]
   ]
 };
 // Pour tout le reste, on ne fige rien : le plan centre sur la villa reste a jour.
@@ -1719,7 +1728,10 @@ const VILLA_ID={"mae":"mae","maé":"mae","villa mae":"mae","villa maé":"mae",
   "lili":"lili","villa lili":"lili","on the rock":"ontherock","ontherock":"ontherock",
   "blackstone":"blackstone","black stone":"blackstone",
   "nature paradise":"natureparadise","happy bay":"happybay",
-  "sainte philomene":"happybay","sainte philomène":"happybay"};
+  "sainte philomene":"happybay","sainte philomène":"happybay",
+  "perla":"perla","villa perla":"perla","jacaranda":"perla","villa jacaranda":"perla",
+  "jacaranda perla":"perla","villa jacaranda perla":"perla","cap creole":"perla",
+  "cap'creole":"perla","cap'créole":"perla","cap créole":"perla"};
 const MOIS=["janvier","février","mars","avril","mai","juin","juillet","août",
   "septembre","octobre","novembre","décembre"];
 function jourMois(ymd){
