@@ -727,6 +727,7 @@ const SECT={S1:"Trois-Îlets / Anses-d'Arlet",S2:"Diamant / Sainte-Luce",S3:"Riv
 const T={
  mae:{S1:10,S2:30,S3:40,S4:55,S5:40,S6:35,S7:65,S8:60,S9:60,S10:100},
  lili:{S1:10,S2:30,S3:40,S4:55,S5:40,S6:35,S7:65,S8:60,S9:60,S10:100},
+ muguets:{S1:10,S2:30,S3:40,S4:55,S5:40,S6:35,S7:65,S8:60,S9:60,S10:100},
  ontherock:{S1:20,S2:10,S3:25,S4:40,S5:40,S6:35,S7:65,S8:60,S9:60,S10:100},
  blackstone:{S1:20,S2:10,S3:25,S4:40,S5:40,S6:35,S7:65,S8:60,S9:60,S10:100},
  natureparadise:{S1:35,S2:20,S3:10,S4:25,S5:45,S6:35,S7:75,S8:70,S9:55,S10:105},
@@ -736,6 +737,7 @@ const T={
 const V=[
  {id:"mae",n:"Villa Maé",c:"Les Trois-Îlets",lat:14.5559,lon:-61.0502},
  {id:"lili",n:"Villa Lili",c:"Les Trois-Îlets",lat:14.5559,lon:-61.0502},
+ {id:"muguets",n:"Villa Muguets",c:"Les Trois-Îlets",lat:14.5537,lon:-61.0548},
  {id:"ontherock",n:"On The Rock",c:"Le Diamant",lat:14.4723,lon:-61.0436},
  {id:"blackstone",n:"Black Stone",c:"Le Diamant",lat:14.4821,lon:-61.0201},
  {id:"natureparadise",n:"Nature Paradise",c:"Rivière-Pilote",lat:14.5259,lon:-60.8754},
@@ -1580,7 +1582,7 @@ const DIA=[
   ["⛽","Station-service","10 min","station service Le Diamant Martinique"]
 ];
 const PRAT={
-  lili:TI, mae:TI, ontherock:DIA, blackstone:DIA,
+  lili:TI, mae:TI, muguets:TI, ontherock:DIA, blackstone:DIA,
   natureparadise:[
     ["🛒","Épicerie Mack 2","Quartier Josseaud","Épicerie Mack 2 Josseaud Rivière-Pilote"],
     ["🛒","Carrefour Contact","Le Vauclin","Carrefour Contact Le Vauclin Martinique"]
@@ -1725,7 +1727,7 @@ const SEJOUR_URL="https://ihcqrqcmtcmunlnymaip.supabase.co/functions/v1/sejour-p
 const CLE_RE=/^[0-9a-z]{10,32}$/;
 // Les noms de villa de l'app equipe ne sont pas les identifiants du compagnon.
 const VILLA_ID={"mae":"mae","maé":"mae","villa mae":"mae","villa maé":"mae",
-  "lili":"lili","villa lili":"lili","on the rock":"ontherock","ontherock":"ontherock",
+  "lili":"lili","villa lili":"lili","muguets":"muguets","villa muguets":"muguets","muguet":"muguets","villa muguet":"muguets","on the rock":"ontherock","ontherock":"ontherock",
   "blackstone":"blackstone","black stone":"blackstone",
   "nature paradise":"natureparadise","happy bay":"happybay",
   "sainte philomene":"happybay","sainte philomène":"happybay",
