@@ -116,7 +116,7 @@ html{scroll-behavior:smooth}
 .nav-in a{flex:none;text-decoration:none;color:rgba(234,244,241,.84);font-size:13px;font-weight:600;
   border:1px solid rgba(234,244,241,.26);border-radius:999px;padding:6px 13px;white-space:nowrap}
 .nav-in a.ici{background:#EAF4F1;color:#0A2E2B;border-color:#EAF4F1}
-#idees,#essentiel,#services,#actus,#noel,#nl-agenda{scroll-margin-top:64px}
+#idees,#essentiel,#services,#actus,#noel,#nl-agenda,#carnaval,#cv-agenda{scroll-margin-top:64px}
 
 header{padding-block:26px 26px;text-shadow:0 2px 20px rgba(0,0,0,.30)}
 h1{text-shadow:0 2px 18px rgba(0,20,30,.35);margin:0;font-size:clamp(34px,8.5vw,58px);line-height:1.02;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
@@ -556,7 +556,95 @@ body.fige{overflow:hidden}
   #noel .nl-btn{width:auto;display:inline-flex}
   #noel .nl-btn+.nl-lien,#noel .nl-apps+.nl-lien{margin-left:16px}
 }
-  </style>
+  /* ---- Carnaval : mêmes composants que Noël ---- */
+#carnaval{margin-top:34px;scroll-margin-top:64px;color:var(--encre)}
+#carnaval [hidden]{display:none!important}
+#carnaval .nl-hero{position:relative;overflow:hidden;border-radius:24px;color:#FFF8E7;display:flex;flex-direction:column;justify-content:flex-end;
+  min-height:min(560px,calc(100svh - 120px));padding:24px 20px 28px;
+  background:linear-gradient(180deg,rgba(8,30,28,0) 0%,rgba(8,30,28,.05) 38%,rgba(8,30,28,.72) 66%,rgba(8,30,28,.94) 100%),
+    url("/compagnon/assets/noel-chante-terrasse-m.webp") center 18%/cover,#0A2E2B;box-shadow:0 14px 34px rgba(10,46,43,.22)}
+#carnaval .nl-kick{font-size:10.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--or-vif);display:flex;align-items:center;gap:7px}
+#carnaval .nl-kick i{width:5px;height:5px;border-radius:50%;background:currentColor}
+#carnaval .nl-hero h2{margin:8px 0 0;font-size:30px;line-height:1.08;font-weight:700;letter-spacing:-.02em;color:#FFF8E7;max-width:15ch;text-shadow:0 2px 14px rgba(0,0,0,.35)}
+#carnaval .nl-hero h2 em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;color:var(--or-vif)}
+#carnaval .nl-hero p{margin:10px 0 0;font-size:14.5px;line-height:1.5;color:rgba(255,248,231,.9);max-width:36ch}
+#carnaval .nl-cta{margin-top:16px;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:var(--or-vif);color:#3A2806;border:0;border-radius:999px;
+  padding:12px 20px;font:inherit;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;cursor:pointer}
+#carnaval .nl-madras{position:absolute;left:0;right:0;bottom:0;height:6px;
+  background:repeating-linear-gradient(90deg,#C8402F 0 14px,#E6BE6A 14px 20px,#1F7A5A 20px 30px,#E6BE6A 30px 34px,#C8402F 34px 44px),#C8402F}
+#carnaval .nl-carte{background:var(--creme);border-radius:22px;padding:20px 18px;box-shadow:0 10px 26px rgba(10,46,43,.12);min-width:0}
+#carnaval .nl-carte h3{margin:0;font-size:20px;line-height:1.2;font-weight:700;letter-spacing:-.01em;color:var(--encre)}
+#carnaval .nl-carte p{margin:8px 0 0;font-size:14.5px;line-height:1.5;color:#3E524D}
+#carnaval .nl-tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--or);margin-bottom:8px}
+#carnaval .nl-une{margin-top:14px}
+#carnaval .nl-une h3{font-size:23px}
+#carnaval .nl-btn{margin-top:14px;display:flex;justify-content:center;align-items:center;width:100%;background:var(--encre);color:#F6FBF9;border-radius:999px;
+  padding:12px 16px;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:0;font-family:inherit;cursor:pointer;
+  box-shadow:0 6px 16px rgba(10,46,43,.22);text-align:center;line-height:1.3}
+#carnaval .nl-lien{display:inline-block;margin-top:12px;color:var(--or);font-weight:700;font-size:13.5px;text-decoration:none;background:none;border:0;padding:0;font-family:inherit;cursor:pointer}
+#carnaval .nl-apps{margin-top:12px;border-radius:16px;background:#fff;border:1px solid #EFE6D3;padding:4px 14px}
+#carnaval .nl-app{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;flex-wrap:wrap}
+#carnaval .nl-app+.nl-app{border-top:1px solid #EFE6D3}
+#carnaval .nl-app b{font-size:14.5px;color:var(--encre)}
+#carnaval .nl-app small{display:block;font-size:12px;color:#5B6B66;font-weight:500}
+#carnaval .nl-store{display:flex;gap:6px}
+#carnaval .nl-store a{font-size:12px;font-weight:700;color:var(--encre);text-decoration:none;border:1px solid #E3DAC6;border-radius:999px;padding:7px 11px;background:var(--creme)}
+#carnaval .nl-agenda{scroll-margin-top:64px;margin-top:14px;background:var(--creme);border-radius:22px;padding:20px 18px 10px;box-shadow:0 10px 26px rgba(10,46,43,.12)}
+#carnaval .nl-agenda h3{margin:0;font-size:21px;color:var(--encre)}
+#carnaval .nl-filtres{display:flex;gap:8px;margin:14px 0 6px}
+#carnaval .nl-filtres button{flex:1;font:inherit;font-size:13px;font-weight:700;border-radius:999px;padding:10px 12px;border:1px solid #E3DAC6;background:#fff;color:var(--encre);cursor:pointer}
+#carnaval .nl-filtres button[aria-pressed="true"]{background:var(--encre);color:#F6FBF9;border-color:var(--encre)}
+#carnaval .nl-liste{list-style:none;margin:0;padding:0}
+#carnaval .nl-ev{display:flex;gap:12px;padding:14px 0;border-top:1px solid #EAE2D0}
+#carnaval .nl-ev:first-child{border-top:0}
+#carnaval .nl-date{flex:none;width:52px;text-align:center;border-radius:12px;background:#F4EBD6;padding:7px 0 6px;align-self:flex-start}
+#carnaval .nl-date b{display:block;font-size:20px;line-height:1;color:var(--encre)}
+#carnaval .nl-date span{display:block;margin-top:3px;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--or)}
+#carnaval .nl-ev-c{min-width:0;flex:1}
+#carnaval .nl-ev-c b{display:block;font-size:15px;line-height:1.3;color:var(--encre)}
+#carnaval .nl-ev-c .l{display:block;margin-top:3px;font-size:13px;color:#3E524D;line-height:1.4}
+#carnaval .nl-ev-c .h{display:block;margin-top:2px;font-size:13px;color:#5B6B66}
+#carnaval .nl-ev-c .h.conf{font-style:italic}
+#carnaval .nl-ev-c .c{display:inline-block;margin-top:6px;font-size:12px;font-weight:600;color:#7A5410;background:#FFF4D6;border-radius:8px;padding:3px 8px}
+#carnaval .nl-ev-c a{display:inline-block;margin-top:7px;font-size:13px;font-weight:700;color:var(--encre);text-decoration:none;border-bottom:1.5px solid var(--or-vif)}
+#carnaval .nl-vide{padding:14px 0;font-size:14px;color:#5B6B66}
+#carnaval .nl-grille{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:14px}
+#carnaval .nl-plats{display:flex;gap:10px;overflow-x:auto;margin:14px -18px 0;padding:2px 18px 6px;scroll-snap-type:x mandatory;scroll-padding:0 18px;-webkit-overflow-scrolling:touch}
+#carnaval .nl-plats::-webkit-scrollbar{display:none}
+#carnaval .nl-plat{flex:0 0 72%;scroll-snap-align:start;background:#fff;border:1px solid #EFE6D3;border-radius:16px;padding:13px 14px}
+#carnaval .nl-plat b{display:block;font-size:15px;color:var(--encre)}
+#carnaval .nl-plat span{display:block;margin-top:4px;font-size:13px;line-height:1.4;color:#5B6B66}
+#carnaval .nl-plat.or{background:#FFF7E4;border-color:#F0DDAE}
+#carnaval .nl-prat{margin-top:14px;background:var(--creme);border-radius:22px;padding:18px 18px 8px;box-shadow:0 10px 26px rgba(10,46,43,.12)}
+#carnaval .nl-prat h3{margin:0 0 6px;font-size:18px;color:var(--encre)}
+#carnaval details{border-top:1px solid #EAE2D0}
+#carnaval details:first-of-type{border-top:0}
+#carnaval summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 0;font-size:15.5px;font-weight:600;color:var(--encre)}
+#carnaval summary::-webkit-details-marker{display:none}
+#carnaval summary::after{content:"+";flex:none;width:26px;height:26px;border-radius:50%;background:#F1EADB;color:var(--encre);display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:500}
+#carnaval details[open] summary::after{content:"–"}
+#carnaval details p{margin:0 0 14px;font-size:14.5px;line-height:1.5;color:#3E524D}
+#carnaval details a{color:var(--or);font-weight:700;text-decoration:none}
+#carnaval .nl-fin{position:relative;overflow:hidden;margin-top:14px;border-radius:24px;padding:26px 20px 28px;background:radial-gradient(110% 90% at 80% 0%,#1F5A50 0%,#0F3A35 50%,#0A2E2B 100%);color:#FFF8E7;box-shadow:0 14px 34px rgba(10,46,43,.22)}
+#carnaval .nl-fin h3{margin:0;font-size:24px;line-height:1.15;font-weight:700;color:#FFF8E7}
+#carnaval .nl-fin h3 em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;color:var(--or-vif)}
+#carnaval .nl-fin p{margin:10px 0 0;font-size:14.5px;line-height:1.5;color:rgba(255,248,231,.86)}
+#carnaval .nl-fin ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+#carnaval .nl-fin li{font-size:14px;color:#FFF8E7;display:flex;gap:9px;align-items:baseline}
+#carnaval .nl-fin li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--or-vif);transform:translateY(-2px)}
+#carnaval .nl-fin .nl-btn{background:var(--or-vif);color:#3A2806;box-shadow:none;margin-top:20px}
+@media (min-width:620px){
+  #carnaval .nl-hero{min-height:440px;padding:40px 36px 40px;
+    background:linear-gradient(90deg,rgba(8,30,28,.9) 0%,rgba(8,30,28,.62) 38%,rgba(8,30,28,0) 68%),url("/compagnon/assets/noel-chante-terrasse.webp") 60% 30%/cover,#0A2E2B}
+  #carnaval .nl-hero h2{font-size:42px}
+  #carnaval .nl-grille{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  #carnaval .nl-plat{flex-basis:46%}
+  #carnaval .nl-btn{width:auto;display:inline-flex}
+  #carnaval .nl-btn+.nl-lien,#carnaval .nl-apps+.nl-lien{margin-left:16px}
+}
+  #carnaval .nl-hero{background:radial-gradient(120% 90% at 85% 10%,#B8323A 0%,#6E1622 45%,#2A0A12 100%)}
+@media (min-width:620px){#carnaval .nl-hero{background:radial-gradient(120% 90% at 85% 10%,#B8323A 0%,#6E1622 45%,#2A0A12 100%)}}
+</style>
 
   <section id="noel" aria-labelledby="nl-titre" hidden>
     <div class="nl-hero">
@@ -630,6 +718,62 @@ body.fige{overflow:hidden}
         <li data-k="fi4">Un transfert ou une excursion privée</li>
       </ul>
       <a class="nl-btn nl-wa" href="#" target="_blank" rel="noopener" data-msg="reveillon" data-k="fi_btn">Parler de mon réveillon à Soleya</a>
+    </div>
+  </section>
+
+  <!-- ===== Page saisonnière : Carnaval (7/01 → 10/02, ou ?carnaval=1) ===== -->
+  <section id="carnaval" aria-labelledby="cv-titre" hidden>
+    <div class="nl-hero">
+      <div class="nl-kick"><i></i><span data-k="kick">Carnaval 2027</span></div>
+      <h2 id="cv-titre" data-k="titre" data-html>Le carnaval, <em>au rythme des vidés</em></h2>
+      <p data-k="accroche">Groupes à pied, orchestres de rue, costumes et tambours : de janvier au mercredi des Cendres, la Martinique vit au rythme du carnaval. Thème 2027 à Fort-de-France : « An zafè nou ! ».</p>
+      <a class="nl-cta" href="#cv-agenda"><span data-k="cta">Voir les dates</span> <span aria-hidden="true">↓</span></a>
+      <div class="nl-madras" aria-hidden="true"></div>
+    </div>
+
+    <article class="nl-carte nl-une">
+      <span class="nl-tag" data-k="tag1">L'immanquable</span>
+      <h3 data-k="jg_t">Les jours gras, du 6 au 10 février</h3>
+      <p data-k="jg_p">Le temps fort du carnaval. Chaque jour a son thème et ses couleurs, et les grandes parades traversent le centre de Fort-de-France. Le mercredi des Cendres, Vaval, le roi du carnaval, est brûlé à la tombée de la nuit.</p>
+      <a class="nl-lien" href="#cv-agenda" data-va-agenda data-k="jg_dates">Voir le programme ›</a>
+    </article>
+
+    <section class="nl-agenda" id="cv-agenda" aria-labelledby="cv-ag-t">
+      <h3 id="cv-ag-t" data-k="ag_t">L'agenda du carnaval 2027</h3>
+      <ul class="nl-liste" id="cv-liste"></ul>
+    </section>
+
+    <article class="nl-carte" style="margin-top:14px">
+      <span class="nl-tag" data-k="tag2">À reconnaître</span>
+      <h3 data-k="pe_t">Les jours et leurs personnages</h3>
+      <p data-k="pe_p">Quelques repères pour suivre la fête comme un Martiniquais.</p>
+      <div class="nl-plats" role="list">
+        <div class="nl-plat or" role="listitem"><b>Vaval</b><span data-k="v1">Le roi du carnaval, une grande figure souvent satirique. Présenté le dimanche gras, brûlé le mercredi des Cendres.</span></div>
+        <div class="nl-plat" role="listitem"><b data-k="v2t">Mariages burlesques</b><span data-k="v2">Le lundi gras, les hommes se déguisent en mariées et les femmes en mariés.</span></div>
+        <div class="nl-plat or" role="listitem"><b data-k="v3t">Diables rouges</b><span data-k="v3">Le mardi gras, la ville passe au rouge et noir, au son des tambours.</span></div>
+        <div class="nl-plat" role="listitem"><b data-k="v4t">Noir et blanc</b><span data-k="v4">Le mercredi des Cendres, tout le monde s'habille en noir et blanc pour accompagner Vaval.</span></div>
+        <div class="nl-plat" role="listitem"><b>Bwadjak</b><span data-k="v5">Les vieilles voitures décorées qui défilent en groupe, avec leur propre show en janvier.</span></div>
+      </div>
+    </article>
+
+    <div class="nl-prat">
+      <h3 data-k="pr_t">Bien vivre le carnaval</h3>
+      <details><summary data-k="pr1">Se garer et circuler</summary><p data-k="pr1p">Pendant les parades, le centre de Fort-de-France est fermé à la circulation et le stationnement y est interdit. Garez-vous en dehors du centre et finissez à pied, ou faites-vous déposer.</p></details>
+      <details><summary data-k="pr2">S'habiller selon le jour</summary><p data-k="pr2p">Rouge et noir le mardi gras, noir et blanc le mercredi des Cendres. Prévoyez des chaussures fermées, de l'eau, de la crème solaire et un petit sac porté devant vous.</p></details>
+      <details><summary data-k="pr3">Anticiper les jours gras</summary><p data-k="pr3p" data-html>Pendant les jours gras, beaucoup de commerces et de services ferment ou réduisent leurs horaires. Faites vos courses avant le week-end. Soleya peut aussi vous faire livrer à la villa : <a href="#" class="nl-wa" data-msg="courses">demandez-nous</a>.</p></details>
+      <details><summary data-k="pr4">Vérifier les horaires</summary><p data-k="pr4p">Les horaires et les parcours des parades sont publiés au fil de la saison. Vérifiez-les sur le programme officiel avant de vous déplacer.</p></details>
+    </div>
+
+    <div class="nl-fin">
+      <h3 data-k="fi_t" data-html>Profiter du carnaval <em>sans le stress</em></h3>
+      <p data-k="fi_p">On s'occupe de la logistique, vous profitez de la fête.</p>
+      <ul>
+        <li data-k="fi1">Un chauffeur pour aller au défilé et rentrer à la villa</li>
+        <li data-k="fi2">Vos courses livrées avant les jours gras</li>
+        <li data-k="fi3">Un chef à domicile pour le dîner après la parade</li>
+        <li data-k="fi4">Un massage à la villa pour récupérer</li>
+      </ul>
+      <a class="nl-btn nl-wa" href="#" target="_blank" rel="noopener" data-msg="carnaval" data-k="fi_btn">Organiser ma journée carnaval avec Soleya</a>
     </div>
   </section>
 
@@ -1882,6 +2026,84 @@ setInterval(chargerAlerte, 10*60*1000);
     sec.querySelectorAll(".nl-wa").forEach(function(el){el.href=WA+encodeURIComponent(tx("wa_intro")+v.n+tx(MSG[el.getAttribute("data-msg")]||"wa_rev"));el.target="_blank";el.rel="noopener";});}
   rendreAgenda();majWa();
   var n=0,t=setInterval(function(){n++;rendreAgenda();majWa();if(n>8)clearInterval(t);},1500);
+  var sel=document.getElementById("selvilla");if(sel)sel.addEventListener("change",majWa);
+})();
+</script>
+
+<script>
+/* ---------- Carnaval : page saisonnière (FR / EN) ----------
+   Visible du 7 janvier au 10 février 2027 (heure de Martinique), ou avec ?carnaval=1.
+   Dates vérifiées sur carnavalmartinique.fr/programme le 29/12/2026.
+   Horaire null = « à confirmer » : compléter quand la ville publie les horaires. */
+(function(){
+  var forcer=/[?&]carnaval=1\b/.test(location.search);
+  var auj=new Date(Date.now()-4*3600e3).toISOString().slice(0,10);
+  if(!(forcer||(auj>="2027-01-07"&&auj<="2027-02-10")))return;
+  var sec=document.getElementById("carnaval");if(!sec)return;sec.hidden=false;
+  var EN=(document.documentElement.lang||"").slice(0,2)==="en"||/\/en\//.test(location.pathname);
+  var L=EN?"en":"fr";
+  var TX={en:{kick:"Carnival 2027",titre:"Carnival, <em>to the beat of the vidés</em>",
+    accroche:"Street bands, costumes and drums: from January to Ash Wednesday, Martinique lives to the rhythm of carnival. Fort-de-France's 2027 theme: « An zafè nou! » (\"It's our business\").",
+    cta:"See the dates",tag1:"Not to be missed",jg_t:"The Fat Days, 6 to 10 February",
+    jg_p:"The high point of carnival. Each day has its own theme and colours, and the big parades fill the centre of Fort-de-France. On Ash Wednesday, Vaval, the carnival king, is burned at nightfall.",
+    jg_dates:"See the programme ›",ag_t:"Carnival calendar 2027",
+    tag2:"Who's who",pe_t:"The days and their characters",pe_p:"A few pointers to enjoy the party like a local.",
+    v1:"The carnival king, a giant and often satirical figure. Unveiled on Fat Sunday, burned on Ash Wednesday.",
+    v2t:"Burlesque weddings",v2:"On Fat Monday, men dress up as brides and women as grooms.",
+    v3t:"Red devils",v3:"On Mardi Gras, the town turns red and black to the beat of the drums.",
+    v4t:"Black and white",v4:"On Ash Wednesday, everyone wears black and white to see Vaval off.",
+    v5:"Decorated old cars that parade in groups, with their own show in January.",
+    pr_t:"Enjoying carnival",pr1:"Parking and getting around",pr1p:"During the parades, central Fort-de-France is closed to traffic and parking is banned. Park outside the centre and walk in, or get dropped off.",
+    pr2:"Dressing for the day",pr2p:"Red and black on Mardi Gras, black and white on Ash Wednesday. Bring closed shoes, water, sunscreen and a small bag worn in front.",
+    pr3:"Planning for the Fat Days",pr3p:'During the Fat Days, many shops and services close or cut their hours. Do your shopping before the weekend. Soleya can also deliver groceries to the villa: <a href="#" class="nl-wa" data-msg="courses">ask us</a>.',
+    pr4:"Checking times",pr4p:"Parade times and routes are published as the season goes on. Check the official programme before you go.",
+    fi_t:"Enjoy carnival, <em>stress-free</em>",fi_p:"We handle the logistics, you enjoy the party.",
+    fi1:"A driver to the parade and back to the villa",fi2:"Groceries delivered before the Fat Days",fi3:"A private chef for dinner after the parade",fi4:"A massage at the villa to recover",fi_btn:"Plan my carnival day with Soleya",
+    nav:"🎭 Carnival",confirm:"Time to be confirmed",prog:"See the programme",vide:"No more dates announced for now. Ask us what's on during your stay.",
+    wa_intro:"Hello Soleya, we are staying at ",wa_car:" and we would like help organising our carnival day. Can you help?",wa_courses:" and we would like groceries delivered before the Fat Days. Can you help?"},
+  fr:{nav:"🎭 Carnaval",confirm:"Horaire à confirmer",prog:"Voir le programme",vide:"Plus de dates annoncées pour l'instant. Demandez-nous ce qui se passe pendant votre séjour.",
+    wa_intro:"Bonjour Soleya, nous sommes à ",wa_car:" et nous aimerions de l'aide pour organiser notre journée carnaval. Pouvez-vous nous aider ?",
+    wa_courses:" et nous aimerions être livrés en courses avant les jours gras. Pouvez-vous nous aider ?"}};
+  function tx(k){return (TX[L]&&TX[L][k])||TX.fr[k]||"";}
+  if(EN){sec.querySelectorAll("[data-k]").forEach(function(el){var v=TX.en[el.getAttribute("data-k")];if(v==null)return;if(el.hasAttribute("data-html"))el.innerHTML=v;else el.textContent=v;});}
+  var nav=document.querySelector(".nav-in");
+  if(nav&&!nav.querySelector('a[href="#carnaval"]')){var a=document.createElement("a");a.href="#carnaval";a.textContent=tx("nav");nav.insertBefore(a,nav.firstChild);}
+
+  var PROG="https://carnavalmartinique.fr/programme";
+  var FDF={fr:"Centre-ville",en:"Town centre"};
+  var AG=[
+    {d:"2027-01-09",t:{fr:"Bwadjak Show",en:"Bwadjak Show"},lieu:{fr:"La Savane",en:"La Savane"},co:"Fort-de-France",h:null,c:{fr:"Les vieilles voitures décorées",en:"Decorated old cars"}},
+    {d:"2027-01-30",t:{fr:"Bèt a Fé",en:"Bèt a Fé"},lieu:{fr:"Autour de la Savane",en:"Around La Savane"},co:"Fort-de-France",h:null,c:{fr:"Parade nocturne",en:"Night parade"}},
+    {d:"2027-01-31",t:{fr:"Grande Parade du Nord",en:"Grand Parade of the North"},lieu:FDF,co:"Le Lorrain",h:{fr:"14 h – 18 h",en:"2–6 pm"}},
+    {d:"2027-02-07",t:{fr:"Grande parade du Dimanche gras",en:"Fat Sunday grand parade"},lieu:FDF,co:"Fort-de-France",h:null,c:{fr:"Présentation de Vaval",en:"Vaval unveiled"}},
+    {d:"2027-02-08",t:{fr:"Parade du Lundi gras",en:"Fat Monday parade"},lieu:FDF,co:"Fort-de-France",h:null,c:{fr:"Mariages burlesques",en:"Burlesque weddings"}},
+    {d:"2027-02-08",t:{fr:"Grande Parade du Sud",en:"Grand Parade of the South"},lieu:FDF,co:"Le François",h:null},
+    {d:"2027-02-09",t:{fr:"Grande parade du Mardi gras",en:"Mardi Gras grand parade"},lieu:FDF,co:"Fort-de-France",h:null,c:{fr:"Diables rouges · en rouge et noir",en:"Red devils · wear red and black"}},
+    {d:"2027-02-10",t:{fr:"Grande parade du Mercredi des Cendres",en:"Ash Wednesday grand parade"},lieu:FDF,co:"Fort-de-France",h:null,c:{fr:"En noir et blanc · Vaval brûlé à la nuit tombée",en:"Wear black and white · Vaval burned at nightfall"}}
+  ];
+  function jour(s){return new Date(s+"T12:00:00");}
+  function moisC(s){return jour(s).toLocaleDateString(EN?"en-GB":"fr-FR",{month:"short"}).replace(".","");}
+  function jourLong(s){return jour(s).toLocaleDateString(EN?"en-GB":"fr-FR",{weekday:"long",day:"numeric",month:"long"});}
+  function e_(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+  function rendre(){
+    var a=new Date(Date.now()-4*3600e3).toISOString().slice(0,10);
+    var l=AG.filter(function(e){return e.d>=a;});
+    document.getElementById("cv-liste").innerHTML=l.length?l.map(function(e){
+      var lieu=[e.lieu&&(e.lieu[L]||e.lieu.fr),e.co].filter(Boolean).map(e_).join(" · ");
+      var h=e.h?'<span class="h">'+e_(e.h[L]||e.h.fr)+'</span>':'<span class="h conf">'+tx("confirm")+'</span>';
+      var c=e.c?'<span class="c">'+e_(e.c[L]||e.c.fr)+'</span><br>':"";
+      return '<li class="nl-ev"><div class="nl-date" aria-hidden="true"><b>'+jour(e.d).getDate()+'</b><span>'+e_(moisC(e.d))+'</span></div>'
+        +'<div class="nl-ev-c"><span style="position:absolute;left:-9999px">'+e_(jourLong(e.d))+'</span><b>'+e_(e.t[L]||e.t.fr)+'</b>'
+        +(lieu?'<span class="l">'+lieu+'</span>':"")+h+c+'<a href="'+PROG+'" target="_blank" rel="noopener">'+tx("prog")+' ›</a></div></li>';
+    }).join(""):'<li class="nl-vide">'+tx("vide")+'</li>';
+  }
+  function doux(){return window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth";}
+  sec.querySelectorAll('.nl-cta,[data-va-agenda]').forEach(function(b){b.addEventListener("click",function(ev){ev.preventDefault();document.getElementById("cv-agenda").scrollIntoView({behavior:doux(),block:"start"});});});
+  var MSG={carnaval:"wa_car",courses:"wa_courses"};
+  function majWa(){if(typeof WA==="undefined")return;var v=(typeof vv==="function"&&vv())||{n:EN?"the villa":"la villa"};
+    sec.querySelectorAll(".nl-wa").forEach(function(el){el.href=WA+encodeURIComponent(tx("wa_intro")+v.n+tx(MSG[el.getAttribute("data-msg")]||"wa_car"));el.target="_blank";el.rel="noopener";});}
+  rendre();majWa();
+  var n=0,t=setInterval(function(){n++;majWa();if(n>8)clearInterval(t);},1500);
   var sel=document.getElementById("selvilla");if(sel)sel.addEventListener("change",majWa);
 })();
 </script>
