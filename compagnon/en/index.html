@@ -643,6 +643,15 @@ body.fige{overflow:hidden}
   #carnaval .nl-btn+.nl-lien,#carnaval .nl-apps+.nl-lien{margin-left:16px}
 }
   #carnaval .nl-hero{background:radial-gradient(120% 90% at 85% 10%,#B8323A 0%,#6E1622 45%,#2A0A12 100%)}
+#carnaval .cv-tenues-bloc{margin-top:14px}
+#carnaval .cv-tenues{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin-top:14px}
+#carnaval .cv-tenue{background:#fff;border:1px solid #EFE6D3;border-radius:16px;padding:14px;min-width:0}
+#carnaval .cv-pastilles{display:flex;gap:6px;margin-bottom:10px}
+#carnaval .cv-pastilles i{width:20px;height:20px;border-radius:50%;display:block}
+#carnaval .cv-jour{display:block;font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--or)}
+#carnaval .cv-tenue b{display:block;margin-top:4px;font-size:17px;color:var(--encre)}
+#carnaval .cv-tenue p{margin:6px 0 0;font-size:14px;line-height:1.45;color:#3E524D}
+@media (min-width:620px){#carnaval .cv-tenues{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media (min-width:620px){#carnaval .nl-hero{background:radial-gradient(120% 90% at 85% 10%,#B8323A 0%,#6E1622 45%,#2A0A12 100%)}}
 </style>
 
@@ -738,28 +747,73 @@ body.fige{overflow:hidden}
       <a class="nl-lien" href="#cv-agenda" data-va-agenda data-k="jg_dates">Voir le programme ›</a>
     </article>
 
+    <section class="nl-carte cv-tenues-bloc" aria-labelledby="cv-te-t">
+      <span class="nl-tag" data-k="tag_te">À porter</span>
+      <h3 id="cv-te-t" data-k="te_t">Comment s'habiller pendant les jours gras</h3>
+      <p data-k="te_p">Chaque jour a son code couleur. Pas besoin d'un costume sophistiqué : portez simplement les couleurs du jour, rejoignez les cortèges et laissez-vous emporter. Ici, le carnaval se vit autant qu'il se regarde.</p>
+      <div class="cv-tenues">
+        <article class="cv-tenue">
+          <div class="cv-pastilles" aria-hidden="true"><i style="background:#E8B730"></i><i style="background:#2E9B5B"></i><i style="background:#2F6FD1"></i><i style="background:#8A3FC2"></i><i style="background:#E0533A"></i></div>
+          <span class="cv-jour" data-k="t1j">Dimanche 7 février · Dimanche gras</span>
+          <b data-k="t1t">Toutes les couleurs</b>
+          <p data-k="t1p">Place à la créativité : vêtements colorés, accessoires extravagants, déguisements. C'est aussi le jour où Vaval est présenté au public.</p>
+        </article>
+        <article class="cv-tenue">
+          <div class="cv-pastilles" aria-hidden="true"><i style="background:#FFFFFF;box-shadow:inset 0 0 0 1px #D9CFBC"></i><i style="background:#1C1C1C"></i></div>
+          <span class="cv-jour" data-k="t2j">Lundi 8 février · Lundi gras</span>
+          <b data-k="t2t">Mariages burlesques</b>
+          <p data-k="t2p">Les rôles s'inversent avec humour : les hommes en mariées, les femmes en mariés. Robes, voiles, costumes et accessoires décalés.</p>
+        </article>
+        <article class="cv-tenue">
+          <div class="cv-pastilles" aria-hidden="true"><i style="background:#C8202F"></i><i style="background:#1C1C1C"></i></div>
+          <span class="cv-jour" data-k="t3j">Mardi 9 février · Mardi gras</span>
+          <b data-k="t3t">Rouge et noir</b>
+          <p data-k="t3p">La journée des diables rouges : cornes, masques, vêtements rouges et noirs, dans une ambiance survoltée.</p>
+        </article>
+        <article class="cv-tenue">
+          <div class="cv-pastilles" aria-hidden="true"><i style="background:#1C1C1C"></i><i style="background:#FFFFFF;box-shadow:inset 0 0 0 1px #D9CFBC"></i></div>
+          <span class="cv-jour" data-k="t4j">Mercredi 10 février · Mercredi des Cendres</span>
+          <b data-k="t4t">Noir et blanc</b>
+          <p data-k="t4p">Les couleurs du deuil, pour accompagner Vaval, le roi du carnaval, brûlé à la tombée de la nuit. Fin des festivités.</p>
+        </article>
+      </div>
+    </section>
+
     <section class="nl-agenda" id="cv-agenda" aria-labelledby="cv-ag-t">
       <h3 id="cv-ag-t" data-k="ag_t">L'agenda du carnaval 2027</h3>
       <ul class="nl-liste" id="cv-liste"></ul>
     </section>
 
+    <div class="nl-grille">
+      <article class="nl-carte">
+        <span class="nl-tag" data-k="tag_bw">Avant les jours gras · 9 janvier</span>
+        <h3 data-k="bw_t">Bwadjak, les voitures emblématiques du carnaval</h3>
+        <p data-k="bw_p">Véritables symboles du carnaval martiniquais, les bwadjak sont de vieilles voitures récupérées, customisées et transformées en créations carnavalesques. Peintures extravagantes, décorations insolites, moteurs qui vrombissent et klaxons qui rythment leur passage : chaque année, leurs créateurs rivalisent d'imagination. Impossible de les manquer, on les entend bien avant de les voir !</p>
+      </article>
+      <article class="nl-carte">
+        <span class="nl-tag" data-k="tag_bf">Avant les jours gras · 30 janvier</span>
+        <h3 data-k="bf_t">Bèt a Fé, la parade des lucioles</h3>
+        <p data-k="bf_p">En créole martiniquais, « bèt a fé » veut dire luciole. À la tombée de la nuit, les rues de Fort-de-France deviennent un spectacle de lumière : les carnavaliers défilent au son des tambours dans des costumes lumineux, comme des milliers de lucioles dans la ville. Une façon féerique de découvrir le carnaval avant les jours gras.</p>
+      </article>
+    </div>
+
     <article class="nl-carte" style="margin-top:14px">
-      <span class="nl-tag" data-k="tag2">À reconnaître</span>
-      <h3 data-k="pe_t">Les jours et leurs personnages</h3>
+      <span class="nl-tag" data-k="tag2">Petit lexique</span>
+      <h3 data-k="pe_t">Les mots du carnaval</h3>
       <p data-k="pe_p">Quelques repères pour suivre la fête comme un Martiniquais.</p>
       <div class="nl-plats" role="list">
-        <div class="nl-plat or" role="listitem"><b>Vaval</b><span data-k="v1">Le roi du carnaval, une grande figure souvent satirique. Présenté le dimanche gras, brûlé le mercredi des Cendres.</span></div>
-        <div class="nl-plat" role="listitem"><b data-k="v2t">Mariages burlesques</b><span data-k="v2">Le lundi gras, les hommes se déguisent en mariées et les femmes en mariés.</span></div>
-        <div class="nl-plat or" role="listitem"><b data-k="v3t">Diables rouges</b><span data-k="v3">Le mardi gras, la ville passe au rouge et noir, au son des tambours.</span></div>
-        <div class="nl-plat" role="listitem"><b data-k="v4t">Noir et blanc</b><span data-k="v4">Le mercredi des Cendres, tout le monde s'habille en noir et blanc pour accompagner Vaval.</span></div>
-        <div class="nl-plat" role="listitem"><b>Bwadjak</b><span data-k="v5">Les vieilles voitures décorées qui défilent en groupe, avec leur propre show en janvier.</span></div>
+        <div class="nl-plat or" role="listitem"><b>Vaval</b><span data-k="v1">Le roi du carnaval : une effigie géante, souvent inspirée de l'actualité. Présenté le dimanche gras, brûlé le mercredi des Cendres.</span></div>
+        <div class="nl-plat" role="listitem"><b data-k="v2t">Le vidé</b><span data-k="v2">Le cortège festif où les spectateurs rejoignent les groupes, dansent et chantent derrière les orchestres. On ne regarde pas un vidé : on le suit.</span></div>
+        <div class="nl-plat" role="listitem"><b data-k="v3t">Le vidé pyjama</b><span data-k="v3">Un vidé au petit matin, auquel on participe… en pyjama.</span></div>
+        <div class="nl-plat or" role="listitem"><b data-k="v4t">Groupes à pied</b><span data-k="v4">Les troupes costumées qui défilent au rythme de leurs tambours et de leurs cuivres.</span></div>
+        <div class="nl-plat" role="listitem"><b>Djab wouj</b><span data-k="v5">« Diable rouge » en créole : la figure du mardi gras, cornes et masque.</span></div>
       </div>
     </article>
 
     <div class="nl-prat">
       <h3 data-k="pr_t">Bien vivre le carnaval</h3>
       <details><summary data-k="pr1">Se garer et circuler</summary><p data-k="pr1p">Pendant les parades, le centre de Fort-de-France est fermé à la circulation et le stationnement y est interdit. Garez-vous en dehors du centre et finissez à pied, ou faites-vous déposer.</p></details>
-      <details><summary data-k="pr2">S'habiller selon le jour</summary><p data-k="pr2p">Rouge et noir le mardi gras, noir et blanc le mercredi des Cendres. Prévoyez des chaussures fermées, de l'eau, de la crème solaire et un petit sac porté devant vous.</p></details>
+      <details><summary data-k="pr2">Ce qu'il faut emporter</summary><p data-k="pr2p">Des chaussures fermées, de l'eau, de la crème solaire et un petit sac porté devant vous. On marche et on danse longtemps !</p></details>
       <details><summary data-k="pr3">Anticiper les jours gras</summary><p data-k="pr3p" data-html>Pendant les jours gras, beaucoup de commerces et de services ferment ou réduisent leurs horaires. Faites vos courses avant le week-end. Soleya peut aussi vous faire livrer à la villa : <a href="#" class="nl-wa" data-msg="courses">demandez-nous</a>.</p></details>
       <details><summary data-k="pr4">Vérifier les horaires</summary><p data-k="pr4p">Les horaires et les parcours des parades sont publiés au fil de la saison. Vérifiez-les sur le programme officiel avant de vous déplacer.</p></details>
     </div>
@@ -2032,14 +2086,21 @@ setInterval(chargerAlerte, 10*60*1000);
     cta:"See the dates",tag1:"Not to be missed",jg_t:"The Fat Days, 6 to 10 February",
     jg_p:"The high point of carnival. Each day has its own theme and colours, and the big parades fill the centre of Fort-de-France. On Ash Wednesday, Vaval, the carnival king, is burned at nightfall.",
     jg_dates:"See the programme ›",ag_t:"Carnival calendar 2027",
-    tag2:"Who's who",pe_t:"The days and their characters",pe_p:"A few pointers to enjoy the party like a local.",
-    v1:"The carnival king, a giant and often satirical figure. Unveiled on Fat Sunday, burned on Ash Wednesday.",
-    v2t:"Burlesque weddings",v2:"On Fat Monday, men dress up as brides and women as grooms.",
-    v3t:"Red devils",v3:"On Mardi Gras, the town turns red and black to the beat of the drums.",
-    v4t:"Black and white",v4:"On Ash Wednesday, everyone wears black and white to see Vaval off.",
-    v5:"Decorated old cars that parade in groups, with their own show in January.",
+    tag_te:"What to wear",te_t:"How to dress for the Fat Days",te_p:"Each day has its own colour code. No need for an elaborate costume: just wear the colours of the day, join the parades and let yourself go. Here, carnival is something you live as much as watch.",
+    t1j:"Sunday 7 February · Dimanche gras",t1t:"Every colour",t1p:"Let your creativity run wild: colourful clothes, outrageous accessories, fancy dress. It's also the day Vaval is unveiled.",
+    t2j:"Monday 8 February · Lundi gras",t2t:"Burlesque weddings",t2p:"Roles are swapped with humour: men dress as brides, women as grooms. Wedding gowns, veils, suits and quirky accessories.",
+    t3j:"Tuesday 9 February · Mardi gras",t3t:"Red and black",t3p:"The day of the red devils: horns, masks, red and black clothes, in an electric atmosphere.",
+    t4j:"Wednesday 10 February · Ash Wednesday",t4t:"Black and white",t4p:"The colours of mourning, to see off Vaval, the carnival king, burned at nightfall. The end of the festivities.",
+    tag_bw:"Before the Fat Days · 9 January",bw_t:"Bwadjak, the iconic cars of carnival",bw_p:"True symbols of Martinique's carnival, bwadjak are old salvaged cars, customised and turned into carnival creations. Outrageous paint jobs, unlikely decorations, roaring engines and horns marking their passage: every year their makers try to outdo each other. You can't miss them, you'll hear them long before you see them!",
+    tag_bf:"Before the Fat Days · 30 January",bf_t:"Bèt a Fé, the firefly parade",bf_p:"In Martinican Creole, « bèt a fé » means firefly. At nightfall, the streets of Fort-de-France become a show of light: performers parade to the drums in glowing costumes, like thousands of fireflies across the city. A magical way to discover carnival before the Fat Days.",
+    tag2:"Little glossary",pe_t:"Carnival words",pe_p:"A few pointers to enjoy the party like a local.",
+    v1:"The carnival king: a giant effigy, often inspired by current events. Unveiled on Fat Sunday, burned on Ash Wednesday.",
+    v2t:"The vidé",v2:"The street procession where onlookers join the groups, dancing and singing behind the bands. You don't watch a vidé: you follow it.",
+    v3t:"The pyjama vidé",v3:"A vidé at dawn, which you join… in your pyjamas.",
+    v4t:"Groupes à pied",v4:"Costumed troupes parading on foot to the beat of their drums and brass.",
+    v5:"« Red devil » in Creole: the Mardi Gras figure, with horns and mask.",
     pr_t:"Enjoying carnival",pr1:"Parking and getting around",pr1p:"During the parades, central Fort-de-France is closed to traffic and parking is banned. Park outside the centre and walk in, or get dropped off.",
-    pr2:"Dressing for the day",pr2p:"Red and black on Mardi Gras, black and white on Ash Wednesday. Bring closed shoes, water, sunscreen and a small bag worn in front.",
+    pr2:"What to bring",pr2p:"Closed shoes, water, sunscreen and a small bag worn in front. You'll walk and dance for hours!",
     pr3:"Planning for the Fat Days",pr3p:'During the Fat Days, many shops and services close or cut their hours. Do your shopping before the weekend. Soleya can also deliver groceries to the villa: <a href="#" class="nl-wa" data-msg="courses">ask us</a>.',
     pr4:"Checking times",pr4p:"Parade times and routes are published as the season goes on. Check the official programme before you go.",
     fi_t:"Enjoy carnival, <em>stress-free</em>",fi_p:"We handle the logistics, you enjoy the party.",
@@ -2057,8 +2118,8 @@ setInterval(chargerAlerte, 10*60*1000);
   var PROG="https://carnavalmartinique.fr/programme";
   var FDF={fr:"Centre-ville",en:"Town centre"};
   var AG=[
-    {d:"2027-01-09",t:{fr:"Bwadjak Show",en:"Bwadjak Show"},lieu:{fr:"La Savane",en:"La Savane"},co:"Fort-de-France",h:null,c:{fr:"Les vieilles voitures décorées",en:"Decorated old cars"}},
-    {d:"2027-01-30",t:{fr:"Bèt a Fé",en:"Bèt a Fé"},lieu:{fr:"Autour de la Savane",en:"Around La Savane"},co:"Fort-de-France",h:null,c:{fr:"Parade nocturne",en:"Night parade"}},
+    {d:"2027-01-09",t:{fr:"Bwadjak Show",en:"Bwadjak Show"},lieu:{fr:"La Savane",en:"La Savane"},co:"Fort-de-France",h:null,c:{fr:"Les voitures du carnaval, customisées et bruyantes",en:"Carnival's customised, noisy cars"}},
+    {d:"2027-01-30",t:{fr:"Bèt a Fé",en:"Bèt a Fé"},lieu:{fr:"Autour de la Savane",en:"Around La Savane"},co:"Fort-de-France",h:null,c:{fr:"Parade de nuit aux costumes lumineux · 18 h – 22 h en 2026",en:"Night parade in glowing costumes · 6–10 pm in 2026"}},
     {d:"2027-01-31",t:{fr:"Grande Parade du Nord",en:"Grand Parade of the North"},lieu:FDF,co:"Le Lorrain",h:{fr:"14 h – 18 h",en:"2–6 pm"}},
     {d:"2027-02-07",t:{fr:"Grande parade du Dimanche gras",en:"Fat Sunday grand parade"},lieu:FDF,co:"Fort-de-France",h:null,c:{fr:"Présentation de Vaval",en:"Vaval unveiled"}},
     {d:"2027-02-08",t:{fr:"Parade du Lundi gras",en:"Fat Monday parade"},lieu:FDF,co:"Fort-de-France",h:null,c:{fr:"Mariages burlesques",en:"Burlesque weddings"}},
