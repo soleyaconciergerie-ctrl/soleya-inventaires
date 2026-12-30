@@ -653,11 +653,8 @@ body.fige{overflow:hidden}
 #carnaval .cv-fig{margin:-14px -14px 12px;overflow:hidden;border-radius:16px 16px 0 0;position:relative}
 #carnaval .nl-carte>.cv-fig{margin:-20px -18px 14px;border-radius:22px 22px 0 0}
 #carnaval .cv-fig img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
-#carnaval .cv-fig figcaption,#carnaval .cv-credit{position:absolute;right:8px;bottom:6px;font-size:10px;color:#fff;background:rgba(0,0,0,.45);border-radius:6px;padding:2px 6px}
-#carnaval .cv-credit{bottom:14px}
-#carnaval .cv-fig a,#carnaval .cv-credit a{color:#fff;text-decoration:underline}
-#carnaval .nl-hero{background:linear-gradient(180deg,rgba(42,10,18,.15) 0%,rgba(42,10,18,.55) 45%,rgba(42,10,18,.95) 100%),url("/compagnon/assets/carnaval-hero.webp") center 30%/cover,#2A0A12}
-@media (min-width:620px){#carnaval .nl-hero{background:linear-gradient(90deg,rgba(42,10,18,.92) 0%,rgba(42,10,18,.6) 40%,rgba(42,10,18,0) 70%),url("/compagnon/assets/carnaval-hero.webp") 60% 35%/cover,#2A0A12}}
+#carnaval .nl-hero{background:radial-gradient(120% 90% at 85% 10%,#B8323A 0%,#6E1622 45%,#2A0A12 100%)}
+@media (min-width:620px){#carnaval .nl-hero{background:radial-gradient(120% 90% at 85% 10%,#B8323A 0%,#6E1622 45%,#2A0A12 100%)}}
 #carnaval .cv-avenir{margin:4px 0 12px;font-size:13.5px;line-height:1.5;color:#3E524D}
 @media (min-width:620px){#carnaval .cv-tenues{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 </style>
@@ -744,7 +741,6 @@ body.fige{overflow:hidden}
       <h2 id="cv-titre" data-k="titre" data-html>Le carnaval, <em>au rythme des vidés</em></h2>
       <p data-k="accroche">Groupes à pied, orchestres de rue, costumes et tambours : de janvier au mercredi des Cendres, la Martinique vit au rythme du carnaval. Thème 2027 à Fort-de-France : « An zafè nou ! ».</p>
       <a class="nl-cta" href="#cv-agenda"><span data-k="cta">Voir les dates</span> <span aria-hidden="true">↓</span></a>
-      <span class="cv-credit">Photo : G. Mannaerts · <a href="https://commons.wikimedia.org/wiki/File:Carnval_FDF_2019_01.jpg" target="_blank" rel="noopener">CC BY-SA 4.0</a></span>
       <div class="nl-madras" aria-hidden="true"></div>
     </div>
 
@@ -761,7 +757,6 @@ body.fige{overflow:hidden}
       <p data-k="te_p">Chaque jour a son code couleur. Pas besoin d'un costume sophistiqué : portez simplement les couleurs du jour, rejoignez les cortèges et laissez-vous emporter. Ici, le carnaval se vit autant qu'il se regarde.</p>
       <div class="cv-tenues">
         <article class="cv-tenue">
-          <figure class="cv-fig"><img src="/compagnon/assets/carnaval-dimanche.webp" alt="Groupe à pied en jaune fluo avec tambours, dimanche gras à Fort-de-France" loading="lazy" width="960" height="640"><figcaption>Photo : G. Mannaerts · <a href="https://commons.wikimedia.org/wiki/File:Carnval_FDF_2019_03.jpg" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption></figure>
           <span class="cv-jour" data-k="t1j">Dimanche 7 février · Dimanche gras</span>
           <b data-k="t1t">Toutes les couleurs</b>
           <p data-k="t1p">Place à la créativité : vêtements colorés, accessoires extravagants, déguisements. C'est aussi le jour où Vaval est présenté au public.</p>
@@ -772,13 +767,11 @@ body.fige{overflow:hidden}
           <p data-k="t2p">Les rôles s'inversent avec humour : les hommes en mariées, les femmes en mariés. Robes, voiles, costumes et accessoires décalés.</p>
         </article>
         <article class="cv-tenue">
-          <figure class="cv-fig"><img src="/compagnon/assets/carnaval-mardi.webp" alt="Diable rouge masqué lors du mardi gras" loading="lazy" width="960" height="640"><figcaption>Photo : Aude Lazaro · <a href="https://commons.wikimedia.org/wiki/File:Diable_rouge_carnaval_Martinique.jpg" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption></figure>
           <span class="cv-jour" data-k="t3j">Mardi 9 février · Mardi gras</span>
           <b data-k="t3t">Rouge et noir</b>
           <p data-k="t3p">La journée des diables rouges : cornes, masques, vêtements rouges et noirs, dans une ambiance survoltée.</p>
         </article>
         <article class="cv-tenue">
-          <figure class="cv-fig"><img src="/compagnon/assets/carnaval-mercredi.webp" alt="Guiablesses en noir et blanc à Fort-de-France" loading="lazy" width="960" height="640"><figcaption>Photo : Aude Lazaro · <a href="https://commons.wikimedia.org/wiki/File:Diablesses_Martinique.jpg" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption></figure>
           <span class="cv-jour" data-k="t4j">Mercredi 10 février · Mercredi des Cendres</span>
           <b data-k="t4t">Noir et blanc</b>
           <p data-k="t4p">Les couleurs du deuil, pour accompagner Vaval, le roi du carnaval, brûlé à la tombée de la nuit. Fin des festivités.</p>
@@ -794,13 +787,13 @@ body.fige{overflow:hidden}
 
     <div class="nl-grille">
       <article class="nl-carte">
-        <figure class="cv-fig"><img src="/compagnon/assets/carnaval-voiture.webp" alt="Voiture décorée et illuminée lors de la Bèt a Fé" loading="lazy" width="960" height="640"><figcaption>Photo : G. Mannaerts · <a href="https://commons.wikimedia.org/wiki/File:Bet_a_fe_2020_02.jpg" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption></figure>
+        <figure class="cv-fig"><img src="/compagnon/assets/carnaval-bwadjak.webp" alt="Un bwadjak entièrement peint à la main, au bord d'un défilé de carnaval en Martinique" data-k-alt="alt_bw" loading="lazy" decoding="async" width="1200" height="569"></figure>
         <span class="nl-tag" data-k="tag_bw">Avant les jours gras · 9 janvier</span>
         <h3 data-k="bw_t">Bwadjak, les voitures emblématiques du carnaval</h3>
         <p data-k="bw_p">Véritables symboles du carnaval martiniquais, les bwadjak sont des voitures récupérées, customisées et transformées en créations carnavalesques. Peintures extravagantes, décorations insolites, moteurs vrombissants et klaxons rythment leur passage dans les rues. Chaque année, leurs créateurs rivalisent d'imagination. Impossible de les manquer… on les entend bien avant de les voir !</p>
       </article>
       <article class="nl-carte">
-        <figure class="cv-fig"><img src="/compagnon/assets/carnaval-betafe.webp" alt="Char lumineux lors de la parade Bèt a Fé à Fort-de-France" loading="lazy" width="960" height="640"><figcaption>Photo : G. Mannaerts · <a href="https://commons.wikimedia.org/wiki/File:Bet_a_fe_2020_01.jpg" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption></figure>
+        <figure class="cv-fig"><img src="/compagnon/assets/carnaval-bet-a-fe.webp" alt="Joueuses de tambour en costumes scintillants pendant la parade de nuit de la Bèt a Fé" data-k-alt="alt_bf" loading="lazy" decoding="async" width="900" height="675"></figure>
         <span class="nl-tag" data-k="tag_bf">Avant les jours gras · 30 janvier</span>
         <h3 data-k="bf_t">Bèt a Fé, la parade des lucioles</h3>
         <p data-k="bf_p">En créole martiniquais, « Bèt a Fé » signifie luciole. À la tombée de la nuit, les rues de Fort-de-France se transforment en un spectacle de lumière : les carnavaliers défilent au rythme des tambours, vêtus de costumes lumineux et scintillants, tels des milliers de lucioles dans la ville. Une façon féerique de découvrir le carnaval martiniquais avant les jours gras.</p>
@@ -2101,6 +2094,7 @@ setInterval(chargerAlerte, 10*60*1000);
     t2j:"Monday 8 February · Lundi gras",t2t:"Burlesque weddings",t2p:"Roles are swapped with humour: men dress as brides, women as grooms. Wedding gowns, veils, suits and quirky accessories.",
     t3j:"Tuesday 9 February · Mardi gras",t3t:"Red and black",t3p:"The day of the red devils: horns, masks, red and black clothes, in an electric atmosphere.",
     t4j:"Wednesday 10 February · Ash Wednesday",t4t:"Black and white",t4p:"The colours of mourning, to see off Vaval, the carnival king, burned at nightfall. The end of the festivities.",
+    alt_bw:"A hand-painted bwadjak parked along a carnival parade in Martinique",alt_bf:"Drummers in glittering costumes during the Bèt a Fé night parade",
     tag_bw:"Before the Fat Days · 9 January",bw_t:"Bwadjak, the iconic cars of carnival",bw_p:"True symbols of Martinique's carnival, bwadjak are salvaged cars, customised and turned into carnival creations. Outrageous paint jobs, unlikely decorations, roaring engines and horns set the rhythm as they pass through the streets. Every year, their makers try to outdo each other. You can't miss them… you'll hear them long before you see them!",
     tag_bf:"Before the Fat Days · 30 January",bf_t:"Bèt a Fé, the firefly parade",bf_p:"In Martinican Creole, « Bèt a Fé » means firefly. At nightfall, the streets of Fort-de-France turn into a show of light: performers parade to the beat of the drums in glowing, glittering costumes, like thousands of fireflies across the city. A magical way to discover Martinique's carnival before the Fat Days.",
     tag2:"Little glossary",pe_t:"Carnival words",pe_p:"A few pointers to enjoy the party like a local.",
@@ -2121,7 +2115,8 @@ setInterval(chargerAlerte, 10*60*1000);
     wa_intro:"Bonjour Soleya, nous sommes à ",wa_car:" et nous aimerions de l'aide pour organiser notre journée carnaval. Pouvez-vous nous aider ?",
     wa_courses:" et nous aimerions être livrés en courses avant les jours gras. Pouvez-vous nous aider ?"}};
   function tx(k){return (TX[L]&&TX[L][k])||TX.fr[k]||"";}
-  if(EN){sec.querySelectorAll("[data-k]").forEach(function(el){var v=TX.en[el.getAttribute("data-k")];if(v==null)return;if(el.hasAttribute("data-html"))el.innerHTML=v;else el.textContent=v;});}
+  if(EN){sec.querySelectorAll("[data-k]").forEach(function(el){var v=TX.en[el.getAttribute("data-k")];if(v==null)return;if(el.hasAttribute("data-html"))el.innerHTML=v;else el.textContent=v;});
+    sec.querySelectorAll("[data-k-alt]").forEach(function(el){var v=TX.en[el.getAttribute("data-k-alt")];if(v)el.alt=v;});}
   var nav=document.querySelector(".nav-in");
   if(nav&&!nav.querySelector('a[href="#carnaval"]')){var a=document.createElement("a");a.href="#carnaval";a.textContent=tx("nav");nav.insertBefore(a,nav.firstChild);}
 
